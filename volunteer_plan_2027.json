@@ -1,5 +1,567 @@
 [
   {
+    "id": "task_813bb141-a027-45aa-a9eb-f819034e2f45",
+    "title": "Easing you into 2026!! Training and Feedback session!",
+    "start": "2026-01-21",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Brownsham",
+      "description": "Join the team, complete your training for the year, drink tea, eat cake then walk or work it off on this relaxed volunteer day. NB. The training is mandatory, so why not do it as a group, whilst eating cake!? This is also an opportunity to feed back to help us deliver workdays that really work for you. We'll also have a property and Wildlife update.",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch, Cake",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "task_b3bfc3eb-3d59-4730-ada7-5870e7562126",
+    "title": "Scrub removal",
+    "start": "2026-01-29",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Brownsham",
+      "description": "Enjoy stunning views while helping the team to manage vegetation in the Culm. We'll be cutting out small trees and gorse to provide a varied age structure and open glades to benefits wildlife in this rare habitat.",
+      "equipment": "Sturdy boots, Wellies, Waterproofs, Packed lunch",
+      "difficulty": "Strenuous"
+    }
+  },
+  {
+    "id": "task_534f65b5-074b-4015-819b-f8b04355ca01",
+    "title": "Scrub removal",
+    "start": "2026-02-04",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Brownsham",
+      "description": "Enjoy stunning views while helping the team to manage vegetation in the Culm. We'll be cutting out small trees and gorse to provide a varied age structure and open glades to benefits wildlife in this rare habitat.",
+      "equipment": "Sturdy boots, Wellies, Waterproofs, Packed lunch",
+      "difficulty": "Strenuous"
+    }
+  },
+  {
+    "id": "task_9e2450ff-7f3e-4ecf-bc19-83d81900ba34",
+    "title": "Gorse bashing",
+    "start": "2026-02-12",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Abbotsham",
+      "description": "Starting with a lovely coastal walk. This is an opportunity to visit this small, yet diverse community of habitats, to improve the age structure of the gorse and create micro habitats to benefit wildlife on the site.",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch",
+      "difficulty": "Strenuous",
+      "parking": {
+        "label": "Seafield carpark",
+        "lat": 51.039322513640236,
+        "lon": -4.250517019508731
+      }
+    }
+  },
+  {
+    "id": "task_3da62382-6678-45f2-a905-3596b11be4d8",
+    "title": "The big beach clean",
+    "start": "2026-02-18",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Peppercombe",
+      "description": "We have some amazing volunteers who clean tonnes of waste off our beaches each year, helping to protect the marine environment. So, if you like a physical challenge then why not join the team cleaning sites from Bucks Mills to Cockington. All waste collected will be recycled where possible.",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch",
+      "difficulty": "Strenuous"
+    }
+  },
+  {
+    "id": "task_f0fc7870-10b0-4f8a-b71d-e9dcf8269264",
+    "title": "Pond clearance and freeing trees",
+    "start": "2026-02-26",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Dunsland",
+      "description": "Help the team clear vegetation from around the pond and remove the parkland guards to improve the site for wildlife and visitors. We'll also be clearing the hedge below the Coach house to improve aesthetics on the site.",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch",
+      "difficulty": "Moderate"
+    }
+  },
+  {
+    "id": "task_5ff6699c-2f0f-4807-9bd9-ee456438125e",
+    "title": "The big box build!!",
+    "start": "2026-03-04",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Brownsham",
+      "description": "Join the team as we merrily build Pied Flycatcher boxes and install them at Brownsham to support the population.",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch",
+      "difficulty": "Moderate"
+    }
+  },
+  {
+    "id": "task_562521b6-e594-4835-9ef2-8beff119ecf4",
+    "title": "Cottage Clear up",
+    "start": "2026-03-18",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Peppercombe",
+      "description": "Help us to improve presentation and to protect the old coastguard cottages by removing encroaching vegetation, tidying paths and digging storm drains.",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch",
+      "difficulty": "Strenuous"
+    }
+  },
+  {
+    "id": "task_a353af39-7afa-44fe-bfcc-1aa9f3acc060",
+    "title": "Drop in",
+    "start": "2026-03-27",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Brownsham",
+      "description": "Drop in at the Brownsham office and I'll put the kettle on. If you have any burning issues, or ideas to improve our volunteer offer, sit down, have a brew and chat things through. Email gregg.wilson@nationaltrust.org.uk or call 07759143814.",
+      "equipment": "",
+      "difficulty": "Moderate"
+    }
+  },
+  {
+    "id": "task_d57338c0-7978-4d02-9f87-6a6b28210791",
+    "title": "Trail Blazers!",
+    "start": "2026-04-01",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Brownsham",
+      "description": "Help us create a brilliant experience for all our visitors at Beckland. We are looking to create a new trail for everyone to enjoy while they visit. This will be self-led, wildlife themed and teach young and old about why Beckland is a wonderful habitat and a special place to visit. All ideas welcome prior to the day. Contact: gregg.wilson@nationaltrust.org.uk",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch",
+      "difficulty": "Moderate"
+    }
+  },
+  {
+    "id": "task_bd018865-e7b7-4f41-8a18-2a742455864f",
+    "title": "Path work",
+    "start": "2026-04-23",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Peppercombe",
+      "description": "Help us to improve presentation and the safety and enjoyment of our visitors by repairing and surfacing the South West Coast Path between Peppercombe and Portledge beach.",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch",
+      "difficulty": "Strenuous"
+    }
+  },
+  {
+    "id": "task_9974556b-09c1-424b-987c-2d14ad3adb3a",
+    "title": "Path work",
+    "start": "2026-05-06",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Bucks Mills",
+      "description": "Help us to improve presentation and the safety and enjoyment of our visitors by repairing and surfacing paths around Bucks Mills hill fort.",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch",
+      "difficulty": "Strenuous"
+    }
+  },
+  {
+    "id": "task_415f36f5-cf5d-4b5b-82b2-599110f02358",
+    "title": "Spring Gathering",
+    "start": "2026-05-07",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Woolacombe",
+      "description": "Join the whole North Devon team as we celebrate the successes of 2025 and look ahead to what's coming up this year. A great chance to meet like-minded people, share ideas and get some free food. More details closer to the time.",
+      "equipment": "Sturdy boots, Waterproofs",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "task_11dd9719-8da9-42ed-94e0-ee1ba598059b",
+    "title": "What's the matter with the scratter?",
+    "start": "2026-05-14",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Brownsham",
+      "description": "Having juiced 1000's of apples our apple press and scratter have seen a lot of action over the years and are showing signs of wear. Calling all budding mechanics, painters and wood workers to get all our juicing kit spick and span.",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch",
+      "difficulty": "Moderate"
+    }
+  },
+  {
+    "id": "task_7d43e9ae-cc9f-4c8c-80db-13c43b511d38",
+    "title": "Drop in",
+    "start": "2026-05-15",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Brownsham",
+      "description": "Drop in at the Brownsham office and I'll put the kettle on. If you have any burning issues, or ideas to improve our volunteer offer, sit down, have a brew and chat things through. Email gregg.wilson@nationaltrust.org.uk or call 07759143814.",
+      "equipment": "",
+      "difficulty": "Moderate"
+    }
+  },
+  {
+    "id": "task_952ed385-1b7e-458d-b72f-458246a0fb54",
+    "title": "Righting and painting railings",
+    "start": "2026-05-19",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Dunsland",
+      "description": "Righting and painting railings in the parkland to retain the charm of Dunsland. A relaxing task in a glorious setting!",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "task_599330f8-d7cf-4d68-8d21-f282a6e7718a",
+    "title": "Brown Hairstreak caterpillar survey",
+    "start": "2026-06-03",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Brixton Barton",
+      "description": "To help us get an idea of the Brown Hairstreak population at Brixton Barton and inform our hedgerow management we will be carrying out a survey using UV light. This is a relatively new method, which will help us locate caterpillars more easily, so if you're a bit of a night owl why not come along. Contact gregg.wilson@nationaltrust.org.uk for details.",
+      "equipment": "Sturdy boots, Waterproofs, Torch, Flask of coffee",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "task_8a8125bd-b2f6-49c2-b484-f309480f7b51",
+    "title": "Cornish (Pasty) encounter",
+    "start": "2026-06-17",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Stowe Barton",
+      "description": "A chance to debate cream and jam, meet new people and learn about what our Cornish counterparts look after over the border. A joint team effort to remove fences and lighter duties at Stowe Barton, near Sandymouth, Kilkhampton. Rewarded with an ice cream or Cornish pasty? Please car share where possible. More details closer to the time.",
+      "equipment": "Sturdy boots, Waterproofs",
+      "difficulty": "Strenuous"
+    }
+  },
+  {
+    "id": "task_36fa0301-da73-45e7-b6f9-c1c69b805eb2",
+    "title": "Bracken bash",
+    "start": "2026-06-18",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Brownsham",
+      "description": "Windbury was once home to the High Brown Fritillary and the Large Blue butterfly. Help us to clear areas of bracken to increase the diversity of wildflowers and micro habitats available for insects, while enjoying the panoramic views of Bideford Bay.",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch",
+      "difficulty": "Moderate"
+    }
+  },
+  {
+    "id": "task_e0f1b231-cc6c-4222-b500-fcdd7891bb2f",
+    "title": "Bracken Bash",
+    "start": "2026-06-24",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Peppercombe",
+      "description": "Release that pent-up aggression, or simply get some exercise in beautiful surroundings. Join us, as we damage the bracken stems to weaken their rhizomes and reduce its dominance of the site.",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch",
+      "difficulty": "Moderate"
+    }
+  },
+  {
+    "id": "task_89bf8289-202a-48f9-932b-6598af6bcec0",
+    "title": "Keeping non-native species at bay",
+    "start": "2026-06-26",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Dunsland",
+      "description": "An excuse to go off the beaten track. Helping us by knocking back invasive species across the site, including Japanese knotweed and Cherry Laurel.",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch",
+      "difficulty": "Moderate"
+    }
+  },
+  {
+    "id": "task_ef5e41a9-7f35-414a-b0d3-c18aa53c236c",
+    "title": "Pond \"play\" and balsam bash",
+    "start": "2026-07-02",
+    "allDay": true,
+    "extendedProps": {
+      "location": "East Titchberry",
+      "description": "Join the team as we wonder down to Shamley Bridge and explore the new woodland. Here we will be removing Himalayan Balsam that has found its way to the site via the meandering stream. We'll also be up on the farm to survey the newly created ponds and scrapes to see what wildlife has taken up residence. Don't forget your wellies.",
+      "equipment": "Sturdy boots, Wellies, Waterproofs, Packed lunch",
+      "difficulty": "Moderate"
+    }
+  },
+  {
+    "id": "task_b5c2182d-3da2-4e61-8bbb-4cceabe00070",
+    "title": "Free the trees!",
+    "start": "2026-07-09",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Dunsland",
+      "description": "Come and join us at our lovely orchard at Dunsland, which was established in 2002. Most of the trees are mature, so its now time to remove their guards, which will make the site much more attractive to our visitors. We'll also be pruning our plum trees to keep them healthy.",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch",
+      "difficulty": "Moderate"
+    }
+  },
+  {
+    "id": "task_ffe153f2-fe6a-481a-a3be-ff3399c64a33",
+    "title": "Drop in",
+    "start": "2026-07-10",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Brownsham",
+      "description": "Drop in at the Brownsham office and I'll put the kettle on. If you have any burning issues, or ideas to improve our volunteer offer, sit down, have a brew and chat things through. Email gregg.wilson@nationaltrust.org.uk or call 07759143814.",
+      "equipment": "",
+      "difficulty": "Moderate"
+    }
+  },
+  {
+    "id": "task_85725bfb-094c-438e-a390-3d5a16aacdaa",
+    "title": "Kipling Tor Tidy",
+    "start": "2026-07-13",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Kipling Tors",
+      "description": "This site was left to the Trust in 1938 and enjoyed by Rudyard Kipling when he attended the Military Service College in Westward Ho! Join the team as we titivate the paths and lookout for all to enjoy. Followed by a cheeky Hockings!",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch",
+      "difficulty": "Strenuous"
+    }
+  },
+  {
+    "id": "task_407da16d-1afc-4d50-8ac5-ba80ccd6149f",
+    "title": "Path improvements",
+    "start": "2026-07-16",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Brownsham",
+      "description": "Help the team to sustain a great visitor experience here at Brownsham by caring for the network of paths in and around Beckland.",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch",
+      "difficulty": "Strenuous"
+    }
+  },
+  {
+    "id": "task_c9c51c7a-44ed-4be8-841e-d947c70be5f2",
+    "title": "Making Hay and bracken bash",
+    "start": "2026-07-20",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Peppercombe",
+      "description": "A relaxed day making hay. Ever fancied having a go with a scythe? Then join the team as we cut our hay meadows and spread green hay to benefit wildlife and clear some of the bracken to diversify the meadow and orchards.",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch",
+      "difficulty": "Moderate"
+    }
+  },
+  {
+    "id": "task_9a80d2eb-3a3f-4e76-bf58-87153c989663",
+    "title": "Summer Orchard Pruning and Balsam Bash",
+    "start": "2026-07-29",
+    "allDay": true,
+    "extendedProps": {
+      "location": "East Titchberry",
+      "description": "A lovely day in our Shamley and East Titchberry Orchards formatively pruning plum trees and summer pruning apples and pears. We'll also be removing fruit from young trees to aid their development and pulling invasive Himalayan Balsam.",
+      "equipment": "Sturdy boots, Wellies, Waterproofs, Packed lunch",
+      "difficulty": "Moderate"
+    }
+  },
+  {
+    "id": "task_ffafff84-47b2-4ba8-a96b-f4744bbb7cb1",
+    "title": "Bioblitz",
+    "start": "2026-08-19",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Burrough Farm",
+      "description": "A rare opportunity during the summer holidays for all generations to explore the whole site, surveying woodland, salt marsh, hedgerows and meadows with the help of the Ranger team and partners. Learn about the vision for the site, recording different species and providing vital data to chart our management. Contact gregg.wilson@nationaltrust.org.uk for further details and to book.",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "task_9f45b586-e8b9-472c-818b-331e4bb681c1",
+    "title": "Tree care, raking off hay",
+    "start": "2026-08-27",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Burrough Farm",
+      "description": "A family day raking off hay to benefit wildflowers and caring for the newly planted trees across the site. Contact gregg.wilson@nationaltrust.org.uk for details.",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch",
+      "difficulty": "Strenuous"
+    }
+  },
+  {
+    "id": "task_1777a89e-fa6d-4b21-be1b-c96e7d8c201f",
+    "title": "The whack pasty walk",
+    "start": "2026-09-10",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Peppercombe",
+      "description": "A lovely walk from Greencliff to Peppercombe, beach cleaning, whacking vegetation, carrying out path widening and repairs as we go. Followed by a warm cuppa and a pasty at Peppercombe? If you've got any energy left, why not bring your cossie for a dip to cool off!!:)",
+      "equipment": "Sturdy boots, Waterproofs, Water, Nibbles",
+      "difficulty": "Strenuous"
+    }
+  },
+  {
+    "id": "task_1577e718-0166-4d64-a16a-68fc8ebe018f",
+    "title": "Woodland and meadow meander",
+    "start": "2026-09-17",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Brownsham",
+      "description": "As we strive to improve our meadows across the property we are now introducing more specialised plants to certain habitats to further increase diversity. Join us for a relaxed stroll around the meadows, as we collect Devils-bit Scabious, Betony, Selfheal etc. to either propagate or sow across our sites in 2026. We'll also be cleaning out Pied fly catcher boxes in the woods to aid nesting success in 2027.",
+      "equipment": "Sturdy boots, Wellies, Waterproofs, Packed lunch",
+      "difficulty": "Moderate"
+    }
+  },
+  {
+    "id": "task_49002378-7101-4902-bf73-6c00875e1c19",
+    "title": "Drop in",
+    "start": "2026-10-05",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Brownsham",
+      "description": "Drop in at the Brownsham office and I'll put the kettle on. If you have any burning issues, or ideas to improve our volunteer offer, sit down, have a brew and chat things through. Email gregg.wilson@nationaltrust.org.uk or call 07759143814.",
+      "equipment": "",
+      "difficulty": "Moderate"
+    }
+  },
+  {
+    "id": "task_825346df-2d66-404a-9c51-4bcdb592a45e",
+    "title": "Apple Pressing and tasting",
+    "start": "2026-10-07",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Dunsland",
+      "description": "Join the fun as we harvest, press and taste the delights of Dunsland orchard. Have a go on our cycle scratter and take some juice home. Bring a container. We'll also be introducing more wildflowers to the meadow.",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "task_55ef4d3b-3728-429f-9ed9-c6e2970afc28",
+    "title": "The big beach clean",
+    "start": "2026-10-12",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Peppercombe",
+      "description": "We have some amazing volunteers who clean tonnes of waste off our beaches each year. So, if you like a physical challenge then why not join the team cleaning sites from Bucks Mills to Cockington. All waste collected will be recycled where possible.",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch",
+      "difficulty": "Strenuous"
+    }
+  },
+  {
+    "id": "task_441e3533-55ef-4e5f-9fc1-a1301560601e",
+    "title": "Culm and a Curry!",
+    "start": "2026-10-14",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Brownsham",
+      "description": "Hone your rural skills as you help us manage the hedgerows in the culm, followed by a hearty curry...Mmmm!!. No previous experience required. All tools and tuition provided.",
+      "equipment": "Sturdy boots, Wellies, Waterproofs",
+      "difficulty": "Moderate"
+    }
+  },
+  {
+    "id": "task_36986abf-2c5d-4911-bb45-09000e09dec5",
+    "title": "Scrub bash",
+    "start": "2026-10-23",
+    "allDay": true,
+    "extendedProps": {
+      "location": "East Titchberry",
+      "description": "There is an abundance of wildlife, with a prevalence of bird song in this lovely hidden meadow at Shamley. Why not come and explore somewhere new and experience it for yourself. We'll be clearing scrub which is starting to dominate the meadow.",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch",
+      "difficulty": "Moderate"
+    }
+  },
+  {
+    "id": "task_ba8da81a-483c-4af4-8b90-4b0251043f03",
+    "title": "Winter Orchard management",
+    "start": "2026-11-06",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Dunsland",
+      "description": "Hone your rural skills while enjoying the delights of Dunsland. Join us as we prune the apple and pears, prepare the ground and sow wildflowers seed to improve this lovely orchard for wildlife.",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch",
+      "difficulty": "Easy"
+    }
+  },
+  {
+    "id": "task_5b87df48-3d90-4a9a-8220-9a55fde1e7aa",
+    "title": "Brown hairstreak egg hunt",
+    "start": "2026-11-09",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Brixton Barton",
+      "description": "Join the team as we search for the elusive Brown Hairstreak butterfly, improve their habitat and care for the trees planted on the site. Contact gregg.wilson@nationaltrust.org.uk for details.",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch",
+      "difficulty": "Moderate"
+    }
+  },
+  {
+    "id": "task_43b5e5a5-d10a-4582-a1be-56802c7888b6",
+    "title": "Winter Orchard Pruning",
+    "start": "2026-11-11",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Brownsham",
+      "description": "Join the team at one of our oldest orchards on the property. A lovely day of pottering and fine tuning your pruning skills, while at the same time helping our orchard to flourish, benefitting visitors and wildlife.",
+      "equipment": "Wellies, Waterproofs, Packed lunch",
+      "difficulty": "Moderate"
+    }
+  },
+  {
+    "id": "task_7e8f2656-2d5e-486c-b0e2-10899fd42afb",
+    "title": "Tree planting at Sloo",
+    "start": "2026-11-18",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Sloo",
+      "description": "Help us to create woodland pasture, as we work together with Portledge estate to improve this lovely site for wildlife. You can also join us as we monitor for Harvest mice. NB. Meet at Bucks Mills Woodland Trust carpark. Enjoy a lovely walk up to site or get a lift with the Rangers.",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch",
+      "difficulty": "Moderate",
+      "parking": {
+        "label": "Bucks Mills carpark",
+        "lat": 50.98514660818071,
+        "lon": -4.340806973497299
+      }
+    }
+  },
+  {
+    "id": "task_be2bcc11-bace-4762-b964-99aeb965140f",
+    "title": "Hedge laying",
+    "start": "2026-11-25",
+    "allDay": true,
+    "extendedProps": {
+      "location": "East Titchberry",
+      "description": "Come and learn this very satisfying rural skill, or simply hone your skills with a bit of practice. We have a large section of hedge at Shamley Bridge that we will finish laying this year. Why not come along and join us. All tools and tuition provided. Please book on this one!! Contact: gregg.wilson@nationaltrust.org.uk",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch",
+      "difficulty": "Moderate"
+    }
+  },
+  {
+    "id": "task_3fc86efa-d3d6-4f51-a401-bc594d63c341",
+    "title": "Scrub bash",
+    "start": "2026-11-30",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Burrough Farm",
+      "description": "Visitors are treated to a spectacle of radiant flowers and buzzing insects when they enter the permissive field at Burrough Farm. Help us to manage encroaching scrub on this, a much used and loved flower rich meadow. Contact gregg.wilson@nationaltrust.org.uk for details.",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch",
+      "difficulty": "Strenuous"
+    }
+  },
+  {
+    "id": "task_d4705d8a-8d32-4b36-b35f-9e3f6fe179ca",
+    "title": "Orchard tidy and BBQ",
+    "start": "2026-12-02",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Peppercombe",
+      "description": "Join us at as we titivate our orchards. There'll be sizzling sausages, banter and lashings of tea to boot!",
+      "equipment": "Sturdy boots, Waterproofs",
+      "difficulty": "Moderate"
+    }
+  },
+  {
+    "id": "task_cdbf9eb0-cb69-4fc1-b7ed-134873b43e80",
+    "title": "Woodland thinning and orchard pruning",
+    "start": "2026-12-09",
+    "allDay": true,
+    "extendedProps": {
+      "location": "East Titchberry",
+      "description": "To provide a diverse habitat for wildlife we will be creating felled and standing deadwood at Shamley Bridge. We'll also be winter pruning the orchards on the farm and adding some mistletoe, so why not join us to hone your skills and help us improve this lovely site for nature.",
+      "equipment": "Sturdy boots, Waterproofs, Packed lunch",
+      "difficulty": "Moderate"
+    }
+  },
+  {
+    "id": "task_49d17eb9-eb87-4615-8205-8de0dd4cb226",
+    "title": "Festive Fun and Frolics",
+    "start": "2026-12-16",
+    "allDay": true,
+    "extendedProps": {
+      "location": "Brownsham",
+      "description": "Join us, as we celebrate the festive season and all our achievements in 2026. Activities and venue TBA.",
+      "equipment": "Festive clobber",
+      "difficulty": "Easy"
+    }
+  },
+  {
     "id": "task_1759f9cd-33a2-4282-9ffe-e3a3f9a0ea5e",
     "title": "Path work",
     "start": "2027-01-06",
